@@ -1,10 +1,10 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
+<head><meta charset="UTF-8">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gustta Shoow | Quiz dos Fãs</title>
+<title>Gustta Shoow | Quiz dos FÃ£s</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
@@ -262,22 +262,22 @@ footer span {
 
 <header>
   <div class="logo">GUSTTA <span>SHOOW</span></div>
-  <div class="tag">QUIZ DOS FÃS</div>
+  <div class="tag">QUIZ DOS FÃƒS</div>
 </header>
 
 <section class="hero">
   <div class="label">DESAFIO EXCLUSIVO</div>
 
-  <h1>VOCÊ É FÃ <span>DE VERDADE?</span></h1>
+  <h1>VOCÃŠ Ã‰ FÃƒ <span>DE VERDADE?</span></h1>
 
   <p class="description">
-    Mostre que você conhece o Gustta Shoow!
-    Responda às perguntas e descubra sua pontuação.
+    Mostre que vocÃª conhece o Gustta Shoow!
+    Responda Ã s perguntas e descubra sua pontuaÃ§Ã£o.
   </p>
 
   <div class="creator">
     <small>PROJETO DESENVOLVIDO POR</small>
-    <h2>MATHEUS <span>E FÃS</span></h2>
+    <h2>MATHEUS <span>E FÃƒS</span></h2>
     <p>Feito com carinho pela comunidade do Gustta Shoow.</p>
   </div>
 </section>
@@ -297,7 +297,7 @@ footer span {
     <div class="answers" id="answers"></div>
 
     <button class="next" id="next" disabled>
-      PRÓXIMA PERGUNTA ?
+      PRÃ“XIMA PERGUNTA ?
     </button>
   </div>
 
@@ -312,34 +312,34 @@ footer span {
 </main>
 
 <footer>
-  QUIZ NÃO OFICIAL • CRIADO POR <span>MATHEUS E FÃS</span>
+  QUIZ NÃƒO OFICIAL â€¢ CRIADO POR <span>MATHEUS E FÃƒS</span>
 </footer>
 
 <script>
 const questions = [
   {
-    q: "Qual é o nome do canal?",
+    q: "Qual Ã© o nome do canal?",
     a: ["Gustta Shoow", "Gusta Games", "Gustavo Play", "Shoow Brasil"],
     c: 0
   },
   {
-    q: "Em qual plataforma está o canal?",
+    q: "Em qual plataforma estÃ¡ o canal?",
     a: ["TikTok", "YouTube", "Instagram", "Twitch"],
     c: 1
   },
   {
-    q: "Qual é o @ do canal informado?",
+    q: "Qual Ã© o @ do canal informado?",
     a: ["@gusta_games", "@gustavo_play", "@gustta_shoow", "@shoow_oficial"],
     c: 2
   },
   {
-    q: "Onde você encontra os vídeos do canal?",
-    a: ["Jornal", "Aplicativo de música", "Site de receitas", "YouTube"],
+    q: "Onde vocÃª encontra os vÃ­deos do canal?",
+    a: ["Jornal", "Aplicativo de mÃºsica", "Site de receitas", "YouTube"],
     c: 3
   },
   {
     q: "Quem este quiz homenageia?",
-    a: ["Os fãs do canal", "Jogadores profissionais", "Criadores de jogos", "Apresentadores"],
+    a: ["Os fÃ£s do canal", "Jogadores profissionais", "Criadores de jogos", "Apresentadores"],
     c: 0
   }
 ];
@@ -379,7 +379,7 @@ function loadQuestion() {
   next.disabled = true;
   next.textContent = current === questions.length - 1
     ? "VER RESULTADO ?"
-    : "PRÓXIMA PERGUNTA ?";
+    : "PRÃ“XIMA PERGUNTA ?";
 }
 
 function choose(index, selected) {
@@ -429,9 +429,9 @@ function finish() {
   let message = "Continue acompanhando o canal e tente novamente!";
 
   if (points === 5) {
-    message = "PERFEITO! Você acertou todas!";
+    message = "PERFEITO! VocÃª acertou todas!";
   } else if (points >= 3) {
-    message = "Muito bem! Você conhece bastante o canal!";
+    message = "Muito bem! VocÃª conhece bastante o canal!";
   }
 
   document.getElementById("message").textContent = message;
